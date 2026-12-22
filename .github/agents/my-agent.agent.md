@@ -4,9 +4,9 @@
 # To make this agent available, merge this file into the default repository branch.
 # For format details, see: https://gh.io/customagents/config
 
-name:
+name:my-agent
 description:
----
+testing the custom agent.
 
 # My Agent
 
